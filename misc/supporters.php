@@ -35,12 +35,19 @@ header("Content-Type: text/html; charset=" . $CHARSET);
             <ul name="support_tier_1" class="tier-1 table-view" aria-labelledby="tier-1-heading">
                 <li>
                     <a href="https://peabody.yale.edu/explore/collections/botany" target="_blank"><img src="<?= $CLIENT_ROOT ?>/images/layout/yu_logo.jpg" alt=""></a>
+                    <p>Yale University Herbarium</p>
+                </li>
+                <li>
+                    <a href="https://colsa.unh.edu/unh-collections/albion-r-hodgdon-herbarium" target="_blank"><img src="<?= $CLIENT_ROOT ?>/images/layout/UNH.png" alt=""></a>
+                    <p>Albion R. Hodgdon Herbarium, University of New Hampshire</p>
                 </li>
                 <li>
                     <a href="https://www.pollyhillarboretum.org/science/herbarium/" target="_blank"><img src="<?= $CLIENT_ROOT ?>/images/layout/PHARB.jpg" alt=""></a>
+                <p>Polly Hill Arboretum Herbarium</p>
                 </li>
                 <li>
                     <a href="<?php $CLIENT_ROOT ?>/collections/misc/collprofiles.php?collid=69&emode=1" target="_blank"><img src="<?= $CLIENT_ROOT ?>/images/layout/HSF.png" alt=""></a>
+                    <p>Highstead Herbarium</p>
                 </li>
             </ul>
             <!-- Tier 2 -->
