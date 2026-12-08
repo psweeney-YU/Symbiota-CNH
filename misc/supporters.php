@@ -39,6 +39,9 @@ header("Content-Type: text/html; charset=" . $CHARSET);
                 <li>
                     <a href="https://www.pollyhillarboretum.org/science/herbarium/" target="_blank"><img src="<?= $CLIENT_ROOT ?>/images/layout/PHARB.jpg" alt=""></a>
                 </li>
+                <li>
+                    <a href="<?php $CLIENT_ROOT ?>/collections/misc/collprofiles.php?collid=69&emode=1" target="_blank"><img src="<?= $CLIENT_ROOT ?>/images/layout/HSF.png" alt=""></a>
+                </li>
             </ul>
             <!-- Tier 2 -->
             <ul name="support_tier_2" class="tier-2 table-view" aria-labelledby="tier-2-heading">
