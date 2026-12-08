@@ -49,6 +49,10 @@ header("Content-Type: text/html; charset=" . $CHARSET);
                     <a href="<?php $CLIENT_ROOT ?>/collections/misc/collprofiles.php?collid=69&emode=1" target="_blank"><img src="<?= $CLIENT_ROOT ?>/images/layout/HSF.png" alt=""></a>
                     <p>Highstead Herbarium</p>
                 </li>
+                <li>
+                    <a href="https://ww1.oswego.edu/biological-sciences/herbarium" target="_blank"><img src="<?= $CLIENT_ROOT ?>/images/layout/suny_osw.png" alt=""></a>
+                    <p style="margin-top:2rem">Herbarium SUNY Oswego</p>
+                </li>
             </ul>
             <!-- Tier 2 -->
             <ul name="support_tier_2" class="tier-2 table-view" aria-labelledby="tier-2-heading">
