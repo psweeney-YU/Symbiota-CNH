@@ -94,6 +94,9 @@ $collectionSearchPage = $SHOULD_USE_HARVESTPARAMS ? '/collections/index.php' : '
 							<li>
 								<a href="<?= $CLIENT_ROOT ?>/includes/membership.php">Membership</a>
 							</li>
+							<li>
+								<a href="<?= $CLIENT_ROOT ?>/misc/supporters.php">Supporters</a>
+							</li>
 						</ul>
 					</li>
 					<li>
